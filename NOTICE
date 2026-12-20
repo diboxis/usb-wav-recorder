@@ -1,0 +1,9 @@
+USB WAV Recorder for Waveshare ESP32-S3-Touch-LCD-1.47
+
+components/esp_lcd_jd9853 and components/esp_lcd_touch_axs5106 are the display and
+touch drivers from Waveshare's ESP-IDF examples
+(https://github.com/waveshareteam/ESP32-S3-Touch-LCD-1.47), Apache License 2.0.
+Pin assignments and panel initialisation in main/board.c follow the same examples.
+
+USB audio capture/playback uses Espressif's usb_host_uac component (Apache-2.0);
+UI uses LVGL (MIT) through Espressif's esp_lvgl_port (Apache-2.0).

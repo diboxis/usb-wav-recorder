@@ -1,0 +1,11 @@
+dependencies:
+  idf: ">=5.4"
+  lvgl/lvgl: "^8.4.0"
+  espressif/esp_lvgl_port: "^2.5.0"
+  espressif/esp_lcd_touch: "^1.1.2"
+  espressif/usb_host_uac: ">=1.5.0"
+  # IDF >= 5.5.3 ships USB host as a managed component (same rule as Espressif's own UAC example)
+  espressif/usb:
+    version: "^1.0.0"
+    rules:
+      - if: "idf_version >=5.5.3"
