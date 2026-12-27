@@ -84,7 +84,7 @@ int storage_list(rec_file_t *out, int max)
         if (!has_wav_ext(e->d_name) || strlen(e->d_name) >= sizeof(out[0].name)) {
             continue;
         }
-        char path[64];
+        char path[300];
         snprintf(path, sizeof(path), "%s/%s", REC_DIR, e->d_name);
         struct stat st;
         if (stat(path, &st) != 0 || S_ISDIR(st.st_mode)) {
