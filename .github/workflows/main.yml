@@ -13,8 +13,11 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-
+      -       uses: actions/checkout@v4
+              
+      - name: Download libraries (LVGL 8.4, esp_lvgl_port, USB audio class driver)
+        run: bash scripts/fetch_deps.sh
+        
       - name: Build (ESP-IDF v5.5.2, esp32s3)
         uses: espressif/esp-idf-ci-action@v1
         with:
